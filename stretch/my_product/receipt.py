@@ -1,9 +1,9 @@
 """ST1 · Adapter ảnh phiếu bọc từ Day 25 VisionAgent (src/lab25/parsing.py).
 
-Bản v0 (chưa sửa ranh giới) để chạy contract test trước khi vá:
-- Dùng nguyên vẹn strip_think / extract_json / extract_fields / _as_box từ Day 25.
-- Lỗi thật khi ghép vào Day 28: _as_box() trả list[float] thay vì 4 int (vi phạm `evidence`),
-  và không chuẩn hoá dd-mm-yyyy -> ISO trong khối JSON/text.
+Đã sửa 2 lỗi ranh giới khi ghép vào Day 28:
+1. Ép bbox từ float (Day 25 `_as_box`) sang 4 int (`_as_int_box`) đúng hợp đồng `evidence`.
+2. Chuẩn hoá ngày giao (`dd/mm/yyyy`, `dd-mm-yyyy`, `yyyy-mm-dd`) sang ISO trong cả khối VLM JSON
+   và OCR text; mọi chữ/trường thừa không tin cậy chỉ nằm trong `raw_text`.
 """
 from __future__ import annotations
 
@@ -65,6 +65,11 @@ def _as_box(v):
     return None
 
 
+def _as_int_box(v) -> list[int] | None:
+    box = _as_box(v)
+    return [int(round(x)) for x in box] if box is not None else None
+
+
 def extract_fields(text: str) -> dict:
     return _first_dict(extract_json(text)) or {}
 
@@ -72,10 +77,28 @@ def extract_fields(text: str) -> dict:
 # ---- Adapter sang hợp đồng anh_phieu (Day 28) -------------------------------
 _ID = re.compile(r"Mã đơn:\s*(DH-\d{3})\b")
 _DATE = re.compile(r"Ngày giao:\s*(\S+)")
+_DATE_FMTS = (
+    (re.compile(r"^\d{2}/\d{2}/\d{4}$"), "%d/%m/%Y"),
+    (re.compile(r"^\d{2}-\d{2}-\d{4}$"), "%d-%m-%Y"),
+    (re.compile(r"^\d{4}-\d{2}-\d{2}$"), "%Y-%m-%d"),
+)
+
+
+def _parse_iso_date(raw) -> str | None:
+    if not isinstance(raw, str):
+        return None
+    s = raw.strip()
+    for pat, fmt in _DATE_FMTS:
+        if pat.match(s):
+            try:
+                return datetime.strptime(s, fmt).date().isoformat()
+            except ValueError:
+                return None
+    return None
 
 
 def parse(blocks: list[dict]) -> dict:
-    """Bản adapter v0 trước khi sửa: giữ nguyên _as_box trả float từ Day 25."""
+    """Trả đúng 6 khoá hợp đồng anh_phieu (docs/CONTRACTS.md)."""
     out: dict = {
         "order_id": None,
         "order_bbox": None,
@@ -93,27 +116,25 @@ def parse(blocks: list[dict]) -> dict:
             box = None
             for k in BOX_KEYS:
                 if k in fields:
-                    box = _as_box(fields[k])
+                    box = _as_int_box(fields[k])
                     break
-            if fields.get("order_id") and out["order_id"] is None:
+            fallback_box = _as_int_box(b.get("bbox"))
+            if isinstance(fields.get("order_id"), str) and re.match(r"^DH-\d{3}$", fields["order_id"]) and out["order_id"] is None:
                 out["order_id"] = fields["order_id"]
-                out["order_bbox"] = box if box is not None else _as_box(b["bbox"])
+                out["order_bbox"] = box if box is not None else fallback_box
             if fields.get("delivered_date") and out["delivered_date"] is None:
-                out["delivered_date"] = fields["delivered_date"]
-                out["date_bbox"] = box if box is not None else _as_box(b["bbox"])
+                iso = _parse_iso_date(fields["delivered_date"])
+                if iso is not None:
+                    out["delivered_date"] = iso
+                    out["date_bbox"] = box if box is not None else fallback_box
             continue
         m = _ID.search(text)
         if m and out["order_id"] is None:
-            out["order_id"], out["order_bbox"] = m.group(1), _as_box(b["bbox"])
+            out["order_id"], out["order_bbox"] = m.group(1), _as_int_box(b.get("bbox"))
         d = _DATE.search(text)
         if d and out["delivered_date"] is None:
-            raw = d.group(1)
-            try:
-                val = datetime.strptime(raw, "%d/%m/%Y").date().isoformat()
-            except ValueError:
-                if "▒" in raw:
-                    continue
-                val = raw
-            out["delivered_date"], out["date_bbox"] = val, _as_box(b["bbox"])
+            iso = _parse_iso_date(d.group(1))
+            if iso is not None:
+                out["delivered_date"], out["date_bbox"] = iso, _as_int_box(b.get("bbox"))
     out["ask_back"] = out["delivered_date"] is None
     return out

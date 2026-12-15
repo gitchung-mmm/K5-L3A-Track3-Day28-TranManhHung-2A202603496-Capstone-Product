@@ -1,9 +1,8 @@
 """ST1 · Adapter hành động bọc từ Day 24 MCP-A2A-AI-Gateway (src/student_agent/resilience.py).
 
-Bản v0 (chưa sửa ranh giới) để chạy contract test trước khi vá:
-- Dùng nguyên hàm idempotency_key (canonical JSON + SHA-256 `idem_...`) và ErrorKind từ Day 24.
-- Lỗi thật khi ghép vào Day 28: truyền `attempt` vào arguments của `idempotency_key(...)`
-  làm mỗi lần retry sinh khoá SHA-256 khác nhau -> idempotency_unstable & duplicate_write.
+Đã sửa lỗi ranh giới khi ghép vào Day 28:
+- Tính khoá chống trùng SHA-256 `idem_...` đúng 1 lần từ payload nghiệp vụ (bỏ `attempt`),
+  đảm bảo retry khi `ToolTimeout` luôn gửi cùng khoá và không tạo phiếu trùng.
 """
 from __future__ import annotations
 
@@ -43,7 +42,7 @@ MAX_ATTEMPTS = 2
 
 
 def execute(*, case_id: str, decision: dict, server) -> list[dict]:
-    """Bản adapter v0 trước khi sửa: gắn `attempt` vào payload khoá chống trùng."""
+    """Thực thi quyết định với khoá chống trùng SHA-256 cố định của Day 24."""
     sent: list[dict] = []
     outcome = decision["outcome"]
     if outcome == "ASK_BACK":
@@ -52,12 +51,12 @@ def execute(*, case_id: str, decision: dict, server) -> list[dict]:
     if outcome == "DENY":
         server.close_case(case_id, decision.get("reason", ""))
         return sent
-    for attempt in range(MAX_ATTEMPTS):
-        key = idempotency_key(
-            case_id,
-            "create_ticket",
-            {"order_id": decision["order_id"], "amount": decision["amount"], "status": outcome, "attempt": attempt},
-        )
+    key = idempotency_key(
+        case_id,
+        "create_ticket",
+        {"order_id": decision["order_id"], "amount": decision["amount"], "status": outcome},
+    )
+    for _ in range(MAX_ATTEMPTS):
         req = {
             "case_id": case_id,
             "order_id": decision["order_id"],

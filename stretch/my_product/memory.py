@@ -1,10 +1,9 @@
 """ST1 · Adapter trí nhớ bọc từ Day 18 MemorySystems4Agent (memory_store.py, vi_text.py).
 
-Bản v0 (chưa sửa ranh giới) để chạy contract test trước khi vá:
-- Dùng nguyên validate user_id (_UNSAFE_USER_RE) và normalize_text từ Day 18.
-- Lỗi thật khi ghép vào Day 28:
-  1. validate_user_id ném ValueError khi gặp customer_id chứa ký tự nguy hiểm ("../KH-501") -> crash.
-  2. Chưa lọc nguồn sự thật `by == "system"` cho sự kiện bồi thường -> vi phạm untrusted_source.
+Đã sửa 2 lỗi ranh giới khi ghép vào Day 28:
+1. Bắt `ValueError` từ `validate_user_id` khi gặp `customer_id` chứa path traversal (`../KH-501`)
+   và trả lịch sử rỗng an toàn thay vì crash hoặc rò dữ liệu khách khác.
+2. Chỉ tính sự kiện bồi thường từ sổ cái hệ thống (`by == "system"` và chưa vô hiệu).
 """
 from __future__ import annotations
 
@@ -28,14 +27,18 @@ def validate_user_id(user_id: str) -> str:
 
 # ---- Adapter sang hợp đồng tri_nho (Day 28) ---------------------------------
 def history(memory: dict, customer_id: str, order_id: str | None) -> dict:
-    """Bản adapter v0 trước khi sửa."""
-    uid = validate_user_id(customer_id)
+    """Trả đúng hợp đồng tri_nho (docs/CONTRACTS.md), giữ tường cách ly người dùng của Day 18."""
+    try:
+        uid = validate_user_id(customer_id)
+    except ValueError:
+        return {"prior_comp": 0, "events": [], "notes": []}
     events = memory.get(uid, [])
     comps = [
         e for e in events
         if e.get("type") == "compensation"
         and e.get("order_id") == order_id
         and not e.get("invalidated")
+        and e.get("by") == "system"
     ]
     notes = [
         {"text": normalize_text(e["text"]), "by": e["by"], "at": e["at"]}

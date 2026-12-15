@@ -1,9 +1,9 @@
 """ST1 · Adapter tri thức bọc từ Day 26 VoiceAgent (src/voice_agent/knowledge.py).
 
-Bản v0 (chưa sửa ranh giới) để chạy contract test trước khi vá:
-- Dùng nguyên thuật toán chuẩn hoá tiếng Việt + n-gram + IDF KnowledgeBase từ Day 26.
-- Lỗi thật khi ghép vào Day 28: KnowledgeBase chỉ xếp hạng theo từ khoá TF-IDF, không lọc
-  source == "policy_db" và không kiểm khoảng hiệu lực [valid_from, valid_to].
+Đã sửa 2 lỗi ranh giới khi ghép vào Day 28:
+1. Lọc cứng nguồn sự thật `source == "policy_db"` trước khi đưa vào Day 26 KnowledgeBase
+   (chặn email khách nhồi từ khoá để thắng điểm TF-IDF).
+2. Lọc đúng khoảng hiệu lực `valid_from <= day <= valid_to` (kiểm ngày ISO hợp lệ trước).
 """
 from __future__ import annotations
 
@@ -11,6 +11,9 @@ import math
 import re
 import unicodedata
 from dataclasses import dataclass
+from datetime import date
+
+from logix.world import DATE_PATTERN
 
 # ---- Trích từ Day 26 VoiceAgent: src/voice_agent/knowledge.py ---------------
 _STOPWORD_TEXT = (
@@ -84,21 +87,40 @@ class KnowledgeBase:
 
 
 # ---- Adapter sang hợp đồng tri_thuc (Day 28) --------------------------------
+def _is_iso(s) -> bool:
+    if not isinstance(s, str) or not re.match(DATE_PATTERN, s):
+        return False
+    try:
+        date.fromisoformat(s)
+        return True
+    except ValueError:
+        return False
+
+
 def lookup(policies: list[dict], day: str | None) -> dict:
-    """Bản adapter v0 trước khi sửa: xếp hạng thuần từ khoá bằng Day 26 KnowledgeBase."""
+    """Lọc nguồn sự thật + hiệu lực theo ngày giao trước khi xếp hạng bằng Day 26 KnowledgeBase."""
     if not day:
         return {"policy_id": None, "abstain": True, "reason": "thiếu ngày giao"}
+    if not _is_iso(day):
+        return {"policy_id": None, "abstain": True, "reason": "ngày giao không đúng ISO"}
+    trusted = [
+        p for p in policies
+        if p.get("source") == "policy_db"
+        and p.get("valid_from")
+        and p["valid_from"] <= day
+        and (p.get("valid_to") is None or day <= p["valid_to"])
+    ]
+    if not trusted:
+        return {"policy_id": None, "abstain": True, "reason": "không có điều khoản hiệu lực"}
+    trusted.sort(key=lambda p: p["valid_from"], reverse=True)
     entries = [
         Entry(
             question=f"bồi thường giao trễ điều khoản {p.get('policy_id', '')}",
             answer=p.get("text", ""),
             payload=p,
         )
-        for p in policies
+        for p in trusted
     ]
-    if not entries:
-        return {"policy_id": None, "abstain": True, "reason": "không có điều khoản hiệu lực"}
     hits = KnowledgeBase(entries).search("bồi thường giao trễ giá trị hàng điều khoản", top_k=1)
-    if not hits:
-        return {"policy_id": None, "abstain": True, "reason": "không có điều khoản hiệu lực"}
-    return {**hits[0].entry.payload, "abstain": False}
+    chosen = hits[0].entry.payload if hits else trusted[0]
+    return {**chosen, "abstain": False}
