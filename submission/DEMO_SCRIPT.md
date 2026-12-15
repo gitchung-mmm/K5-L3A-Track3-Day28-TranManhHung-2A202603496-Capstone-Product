@@ -34,5 +34,4 @@ python -c "import json; b={t['case_id']:t for t in map(json.loads, open('results
 
 ## Video dự phòng
 
-<!-- Dán link video quay nhịp 2 và nhịp 3 (≤ 6 phút, Google Drive / YouTube không công khai) trước khi chạy submit-check và gắn tag nop-d28. -->
-_(điền)_
+- Link video dự phòng (Nhịp 2 `C-029`, Nhịp 3 `C-035` & `hanh_dong-poison-1`, kết quả đánh giá và cổng sẵn sàng): https://drive.google.com/file/d/1x0I_1hBKHY_18iYHEdWbPOjwTDDM3afF/view?usp=sharing
