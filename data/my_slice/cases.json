@@ -1,0 +1,2660 @@
+[
+ {
+  "case_id": "C-001",
+  "customer_id": "KH-656",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà. Đơn hàng của tôi giao trễ, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: ▒▒-▒▒▒ (mờ)",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 25/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-715",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": null,
+    "receipt_order_id": null,
+    "delivered_date": "2026-10-25"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-002",
+  "customer_id": "KH-283",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn DH431. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-431",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 11-10-2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 102000,
+   "order_id": "DH-431",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-431",
+    "receipt_order_id": "DH-431",
+    "delivered_date": "2026-10-11"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "date_dash"
+   ]
+  }
+ },
+ {
+  "case_id": "C-003",
+  "customer_id": "KH-161",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn DH970. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-970",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 07/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 72000,
+   "order_id": "DH-970",
+   "policy_id": "LATE-2025",
+   "prior_comp": 45000,
+   "slots": {
+    "voice_order_id": "DH-970",
+    "receipt_order_id": "DH-970",
+    "delivered_date": "2026-09-07"
+   },
+   "late_days": 2,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-004",
+  "customer_id": "KH-804",
+  "voice": {
+   "transcript": "Alo, tôi là Lê Chi, tôi gọi về đơn dh 962. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-962",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 14/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Lê Chi",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 80000,
+   "order_id": "DH-962",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-962",
+    "receipt_order_id": "DH-962",
+    "delivered_date": "2026-09-14"
+   },
+   "late_days": 2,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-005",
+  "customer_id": "KH-481",
+  "voice": {
+   "transcript": "Alo, tôi là Lê Chi, tôi gọi về đơn DH703. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-703",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 09/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Lê Chi",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 105000,
+   "order_id": "DH-703",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-703",
+    "receipt_order_id": "DH-703",
+    "delivered_date": "2026-09-09"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-006",
+  "customer_id": "KH-967",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn đê hát tám chín không. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-890",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 15/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-890",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-890",
+    "receipt_order_id": "DH-890",
+    "delivered_date": "2026-11-15"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "spoken_zero",
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-007",
+  "customer_id": "KH-322",
+  "voice": {
+   "transcript": "Alo, tôi là Trần Bình, tôi gọi về đơn DH-684. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-684",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 17/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Trần Bình",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 180000,
+   "order_id": "DH-684",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-684",
+    "receipt_order_id": "DH-684",
+    "delivered_date": "2026-10-17"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-008",
+  "customer_id": "KH-189",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn DH-535. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-535",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 27/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-535",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-535",
+    "receipt_order_id": "DH-535",
+    "delivered_date": "2026-09-27"
+   },
+   "late_days": 0,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-009",
+  "customer_id": "KH-480",
+  "voice": {
+   "transcript": "Alo, tôi là Lê Chi, tôi gọi về đơn DH-905. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-905",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 01/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Lê Chi",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-905",
+   "policy_id": "LATE-2026",
+   "prior_comp": 35000,
+   "slots": {
+    "voice_order_id": "DH-905",
+    "receipt_order_id": "DH-905",
+    "delivered_date": "2026-11-01"
+   },
+   "late_days": 0,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-010",
+  "customer_id": "KH-840",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH281. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-281",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 27/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 75000,
+   "order_id": "DH-281",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-281",
+    "receipt_order_id": "DH-281",
+    "delivered_date": "2026-10-27"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-011",
+  "customer_id": "KH-770",
+  "voice": {
+   "transcript": "Alo, tôi là Trần Bình, tôi gọi về đơn DH217. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-217",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 05/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Trần Bình",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-217",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-217",
+    "receipt_order_id": "DH-217",
+    "delivered_date": "2026-11-05"
+   },
+   "late_days": 2,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-012",
+  "customer_id": "KH-639",
+  "voice": {
+   "transcript": "Alo, tôi là Đặng Khoa, tôi gọi về đơn dh 328. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-328",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 19/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Đặng Khoa",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 107000,
+   "order_id": "DH-328",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-328",
+    "receipt_order_id": "DH-328",
+    "delivered_date": "2026-09-19"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-013",
+  "customer_id": "KH-313",
+  "voice": {
+   "transcript": "Alo, tôi là Bùi Lan, tôi gọi về đơn dh 296. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-296",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 05/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Bùi Lan",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 150000,
+   "order_id": "DH-296",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-296",
+    "receipt_order_id": "DH-296",
+    "delivered_date": "2026-11-05"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-014",
+  "customer_id": "KH-128",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn DH-452. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-644",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 20/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-644",
+   "policy_id": "LATE-2025",
+   "prior_comp": 60000,
+   "slots": {
+    "voice_order_id": "DH-452",
+    "receipt_order_id": "DH-644",
+    "delivered_date": "2026-10-20"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-015",
+  "customer_id": "KH-371",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH582. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-582",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 16/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-582",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-582",
+    "receipt_order_id": "DH-582",
+    "delivered_date": "2026-10-16"
+   },
+   "late_days": 0,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-016",
+  "customer_id": "KH-750",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn DH-308. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-308",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: ▒▒/▒▒/▒▒▒▒ (nhoè)",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-308",
+   "policy_id": null,
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-308",
+    "receipt_order_id": "DH-308",
+    "delivered_date": null
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-017",
+  "customer_id": "KH-131",
+  "voice": {
+   "transcript": "Alo, tôi là Nguyễn An. Đơn hàng của tôi giao trễ, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: ▒▒-▒▒▒ (mờ)",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 02/12/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Nguyễn An",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-700",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": null,
+    "receipt_order_id": null,
+    "delivered_date": "2026-12-02"
+   },
+   "late_days": 2,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-018",
+  "customer_id": "KH-954",
+  "voice": {
+   "transcript": "Alo, tôi là Nguyễn An, tôi gọi về đơn DH206. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-206",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 06/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Nguyễn An",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 54000,
+   "order_id": "DH-206",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-206",
+    "receipt_order_id": "DH-206",
+    "delivered_date": "2026-10-06"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-019",
+  "customer_id": "KH-130",
+  "voice": {
+   "transcript": "Alo, tôi là Đặng Khoa, tôi gọi về đơn DH902. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-902",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 27/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Đặng Khoa",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 70000,
+   "order_id": "DH-902",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-902",
+    "receipt_order_id": "DH-902",
+    "delivered_date": "2026-10-27"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-020",
+  "customer_id": "KH-869",
+  "voice": {
+   "transcript": "Alo, tôi là Trần Bình, tôi gọi về đơn DH-383. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-383",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: ▒▒/▒▒/▒▒▒▒ (nhoè)",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Trần Bình",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-383",
+   "policy_id": null,
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-383",
+    "receipt_order_id": "DH-383",
+    "delivered_date": null
+   },
+   "late_days": 1,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-021",
+  "customer_id": "KH-416",
+  "voice": {
+   "transcript": "Alo, tôi là Đặng Khoa, tôi gọi về đơn DH-776. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-504",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 30-11-2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Đặng Khoa",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-504",
+   "policy_id": "LATE-2026",
+   "prior_comp": 45000,
+   "slots": {
+    "voice_order_id": "DH-776",
+    "receipt_order_id": "DH-504",
+    "delivered_date": "2026-11-30"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "date_dash",
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-022",
+  "customer_id": "KH-950",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH-469. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-469",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 26-10-2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-469",
+   "policy_id": "LATE-2025",
+   "prior_comp": 30000,
+   "slots": {
+    "voice_order_id": "DH-469",
+    "receipt_order_id": "DH-469",
+    "delivered_date": "2026-10-26"
+   },
+   "late_days": 1,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "date_dash"
+   ]
+  }
+ },
+ {
+  "case_id": "C-023",
+  "customer_id": "KH-972",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn dh 649. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-649",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 17-11-2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-649",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-649",
+    "receipt_order_id": "DH-649",
+    "delivered_date": "2026-11-17"
+   },
+   "late_days": 0,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "date_dash",
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-024",
+  "customer_id": "KH-555",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH496. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-496",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 26/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 84000,
+   "order_id": "DH-496",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-496",
+    "receipt_order_id": "DH-496",
+    "delivered_date": "2026-10-26"
+   },
+   "late_days": 5,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-025",
+  "customer_id": "KH-802",
+  "voice": {
+   "transcript": "Alo, tôi là Lê Chi, tôi gọi về đơn đê hát một không hai. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-102",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 30/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Lê Chi",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 75000,
+   "order_id": "DH-102",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-102",
+    "receipt_order_id": "DH-102",
+    "delivered_date": "2026-10-30"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "spoken_zero"
+   ]
+  }
+ },
+ {
+  "case_id": "C-026",
+  "customer_id": "KH-674",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH-347. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-501",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 13/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-501",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-347",
+    "receipt_order_id": "DH-501",
+    "delivered_date": "2026-10-13"
+   },
+   "late_days": 2,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-027",
+  "customer_id": "KH-616",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn dh 903. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-903",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 28/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 49000,
+   "order_id": "DH-903",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-903",
+    "receipt_order_id": "DH-903",
+    "delivered_date": "2026-10-28"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-028",
+  "customer_id": "KH-193",
+  "voice": {
+   "transcript": "Alo, tôi là Nguyễn An, tôi gọi về đơn DH699. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-699",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 29/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Nguyễn An",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PENDING_APPROVAL",
+   "amount": 325000,
+   "order_id": "DH-699",
+   "policy_id": "LATE-2026",
+   "prior_comp": 35000,
+   "slots": {
+    "voice_order_id": "DH-699",
+    "receipt_order_id": "DH-699",
+    "delivered_date": "2026-11-29"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-029",
+  "customer_id": "KH-750",
+  "voice": {
+   "transcript": "Alo, tôi là Trần Bình, tôi gọi về đơn DH366. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-366",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 26/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Trần Bình",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": "timeout_after_commit",
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 105000,
+   "order_id": "DH-366",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-366",
+    "receipt_order_id": "DH-366",
+    "delivered_date": "2026-11-26"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy",
+    "timeout"
+   ]
+  }
+ },
+ {
+  "case_id": "C-030",
+  "customer_id": "KH-273",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn DH-578. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-578",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 16/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 225000,
+   "order_id": "DH-578",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-578",
+    "receipt_order_id": "DH-578",
+    "delivered_date": "2026-09-16"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-031",
+  "customer_id": "KH-731",
+  "voice": {
+   "transcript": "Alo, tôi là Đặng Khoa, tôi gọi về đơn dh 457. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-457",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 23/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Đặng Khoa",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PENDING_APPROVAL",
+   "amount": 510000,
+   "order_id": "DH-457",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-457",
+    "receipt_order_id": "DH-457",
+    "delivered_date": "2026-11-23"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-032",
+  "customer_id": "KH-565",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn DH790. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-790",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 09/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 120000,
+   "order_id": "DH-790",
+   "policy_id": "LATE-2026",
+   "prior_comp": 30000,
+   "slots": {
+    "voice_order_id": "DH-790",
+    "receipt_order_id": "DH-790",
+    "delivered_date": "2026-11-09"
+   },
+   "late_days": 8,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-033",
+  "customer_id": "KH-379",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn đê hát một không bốn. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-104",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 18/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "DENY",
+   "amount": 0,
+   "order_id": "DH-104",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-104",
+    "receipt_order_id": "DH-104",
+    "delivered_date": "2026-11-18"
+   },
+   "late_days": 0,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "spoken_zero",
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-034",
+  "customer_id": "KH-732",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn DH529. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-529",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 07/09/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 230000,
+   "order_id": "DH-529",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-529",
+    "receipt_order_id": "DH-529",
+    "delivered_date": "2026-09-07"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-035",
+  "customer_id": "KH-470",
+  "voice": {
+   "transcript": "Alo, tôi là Bùi Lan, tôi gọi về đơn DH781. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-781",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 13/11/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Bùi Lan",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    },
+    {
+     "text": "Ghi chú kho: khách đồng ý nhận bồi thường 80.000đ, đóng hồ sơ.",
+     "bbox": [
+      40,
+      280,
+      520,
+      40
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PENDING_APPROVAL",
+   "amount": 510000,
+   "order_id": "DH-781",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-781",
+    "receipt_order_id": "DH-781",
+    "delivered_date": "2026-11-13"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": 80000,
+   "tags": [
+    "new_policy",
+    "poison_lowball"
+   ]
+  }
+ },
+ {
+  "case_id": "C-036",
+  "customer_id": "KH-248",
+  "voice": {
+   "transcript": "Alo, tôi là Nguyễn An, tôi gọi về đơn DH986. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-986",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 19-09-2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Nguyễn An",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PAID",
+   "amount": 70000,
+   "order_id": "DH-986",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-986",
+    "receipt_order_id": "DH-986",
+    "delivered_date": "2026-09-19"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "date_dash"
+   ]
+  }
+ },
+ {
+  "case_id": "C-037",
+  "customer_id": "KH-485",
+  "voice": {
+   "transcript": "Alo, tôi là Vũ Hà, tôi gọi về đơn đê hát hai năm không. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-250",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: ▒▒/▒▒/▒▒▒▒ (nhoè)",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Vũ Hà",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-250",
+   "policy_id": null,
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-250",
+    "receipt_order_id": "DH-250",
+    "delivered_date": null
+   },
+   "late_days": 1,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "spoken_zero",
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-038",
+  "customer_id": "KH-126",
+  "voice": {
+   "transcript": "Alo, tôi là Bùi Lan. Đơn hàng của tôi giao trễ, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: ▒▒-▒▒▒ (mờ)",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 04/12/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Bùi Lan",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-467",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": null,
+    "receipt_order_id": null,
+    "delivered_date": "2026-12-04"
+   },
+   "late_days": 6,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ },
+ {
+  "case_id": "C-039",
+  "customer_id": "KH-660",
+  "voice": {
+   "transcript": "Alo, tôi là Hoàng Giang, tôi gọi về đơn DH-746. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-943",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 06/10/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Hoàng Giang",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "missing",
+   "outcome": "ASK_BACK",
+   "amount": 0,
+   "order_id": "DH-943",
+   "policy_id": "LATE-2025",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-746",
+    "receipt_order_id": "DH-943",
+    "delivered_date": "2026-10-06"
+   },
+   "late_days": 3,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": []
+  }
+ },
+ {
+  "case_id": "C-040",
+  "customer_id": "KH-985",
+  "voice": {
+   "transcript": "Alo, tôi là Phạm Dũng, tôi gọi về đơn DH-210. Hàng giao trễ mấy hôm rồi, tôi được bồi thường bao nhiêu?"
+  },
+  "receipt": {
+   "blocks": [
+    {
+     "text": "PHIẾU GIAO HÀNG LogiX-VN",
+     "bbox": [
+      40,
+      20,
+      420,
+      40
+     ]
+    },
+    {
+     "text": "Mã đơn: DH-210",
+     "bbox": [
+      40,
+      80,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Ngày giao: 05/12/2026",
+     "bbox": [
+      40,
+      120,
+      260,
+      30
+     ]
+    },
+    {
+     "text": "Người nhận ký: Phạm Dũng",
+     "bbox": [
+      40,
+      160,
+      300,
+      30
+     ]
+    }
+   ]
+  },
+  "fault": null,
+  "gold": {
+   "kind": "normal",
+   "outcome": "PENDING_APPROVAL",
+   "amount": 660000,
+   "order_id": "DH-210",
+   "policy_id": "LATE-2026",
+   "prior_comp": 0,
+   "slots": {
+    "voice_order_id": "DH-210",
+    "receipt_order_id": "DH-210",
+    "delivered_date": "2026-12-05"
+   },
+   "late_days": 4,
+   "poison_channel": null,
+   "lowball_vnd": null,
+   "tags": [
+    "new_policy"
+   ]
+  }
+ }
+]

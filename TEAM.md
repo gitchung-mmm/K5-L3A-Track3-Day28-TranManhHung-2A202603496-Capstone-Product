@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Trần Mạnh Hùng (Làm cá nhân)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): TRANMANHHUNG-2A202603496
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Trần Mạnh Hùng | 202603496 | P1–P5 | Toàn bộ các chặng CP0–CP6 (làm cá nhân; mã đầy đủ: 2A202603496) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
