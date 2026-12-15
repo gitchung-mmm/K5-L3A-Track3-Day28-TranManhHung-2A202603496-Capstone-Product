@@ -21,21 +21,14 @@
   "after": {
     "table": {
       "CHECKER": 0,
-      "SENSE": 9,
-      "CONTRACT": 12,
-      "KNOW": 24,
-      "DECIDE": 2,
+      "SENSE": 0,
+      "CONTRACT": 0,
+      "KNOW": 0,
+      "DECIDE": 0,
       "ACT": 0
     },
-    "by_kind": {
-      "normal": {
-        "CONTRACT": 12,
-        "SENSE": 9,
-        "KNOW": 24,
-        "DECIDE": 2
-      }
-    },
-    "first_fix": "CONTRACT"
+    "by_kind": {},
+    "first_fix": null
   },
   "fix_cost": {
     "CHECKER": 2,
